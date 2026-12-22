@@ -15,7 +15,7 @@
     "check:unit": "node --test 'test/**/*.test.js'"
   },
   "devDependencies": {
-    "npm-run-all2": "^7.0.0",
+    "npm-run-all2": "^9.0.0",
     "remark-cli": "^12.0.0",
     "remark-preset-lint-consistent": "^6.0.0",
     "remark-preset-lint-recommended": "^7.0.0"
